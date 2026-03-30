@@ -3,6 +3,8 @@
 Flask User Authentication System
 A simple, secure web application built with Flask and MySQL that allows users to sign up with hashed credentials. This project was developed as part of the SEN311 backend development assignment.
 
+<br>
+
 ## Features
 User Signup: Secure registration form with field validation.
 
@@ -12,12 +14,16 @@ Database Integration: Connects to a MySQL database using flask-mysqldb.
 
 Bootstrap UI: Clean, responsive interface using Bootstrap 5.
 
+<br>
+
 ## Tech Stack
 Backend: Python / Flask
 
 Database: MySQL (XAMPP / phpMyAdmin)
 
 Frontend: HTML5, CSS3, Bootstrap 5
+
+<br>
 
 ## Prerequisites
 Before running this project, ensure you have the following installed:
@@ -27,6 +33,8 @@ Before running this project, ensure you have the following installed:
 - XAMPP (for Apache and MySQL)
 
 - A virtual environment (.venv)
+
+<br>
 
 ## Installation & Setup
 ### Database Setup
